@@ -1,0 +1,27 @@
+{
+  "name": "PTAヤクイン｜PTA役員・委員の名簿と仕事の割り当て",
+  "short_name": "PTAヤクイン",
+  "description": "家庭：保護者名・子どもの学年組（きょうだいは同じ家庭）・連絡のメモ・これまでの役（年度と役）・免除（理由）。役員：会長・副会長・書記・会計・監査など（人数）。委員会：学級委員・広報・保健体育・文化・地区など、学級ごとの人数。割り当て表：学級",
+  "id": "/pta-yakuin/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#0891b2",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
